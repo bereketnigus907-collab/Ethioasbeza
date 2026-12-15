@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="am">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Ethio Asbeza - Natural Ethiopian honey, butter, shiro and berbere.">
+<title>Ethio Asbeza | ኢትዮ አስቤዛ</title>
+<style>
+:root{--brown:#382417;--brown2:#583820;--gold:#d69b35;--cream:#fff8eb;--paper:#fffdf8;--muted:#76695e;--line:#eadfce;--green:#486b3c}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,"Noto Sans Ethiopic",sans-serif;background:var(--cream);color:var(--brown);line-height:1.55}
+button,input,textarea,select{font:inherit}button,a{cursor:pointer}a{color:inherit;text-decoration:none}
+.topbar{background:var(--brown);color:#fff;padding:8px 5%;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:13px}
+header{background:var(--paper);position:sticky;top:0;z-index:5;box-shadow:0 2px 12px #38241712}
+.nav{max-width:1180px;margin:auto;padding:14px 22px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:22px}.logo{width:45px;height:45px;border-radius:50%;display:grid;place-items:center;background:var(--gold);font-size:25px}
+.navlinks{display:flex;gap:20px;align-items:center;font-size:14px}.navlinks a:hover{color:#a56c17}
+select{border:1px solid var(--line);background:white;border-radius:9px;padding:9px;color:var(--brown)}
+.hero{background:linear-gradient(115deg,#2e1c12ed,#583820d9),radial-gradient(circle at 80% 20%,#d69b35,transparent 40%);color:white;padding:75px 22px}
+.hero-inner{max-width:1120px;margin:auto;display:grid;grid-template-columns:1.3fr .7fr;gap:35px;align-items:center}
+.eyebrow{color:#f4c66c;font-weight:bold;letter-spacing:2px;text-transform:uppercase;font-size:12px}
+h1{font-size:clamp(36px,6vw,62px);line-height:1.08;margin:12px 0}.hero p{font-size:18px;color:#f5e9d9;max-width:650px}
+.hero-art{min-height:240px;border:1px solid #ffffff35;border-radius:25px;background:linear-gradient(145deg,#ffffff18,#ffffff08);display:grid;place-items:center;font-size:100px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}
+.btn{border:0;border-radius:10px;padding:12px 18px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;gap:8px}
+.primary{background:var(--gold);color:#2d1d11}.secondary{background:#fff;color:var(--brown)}.outline{background:transparent;border:1px solid #ffffff8c;color:#fff}
+main{max-width:1120px;margin:auto;padding:55px 22px}.section-head{text-align:center;margin-bottom:28px}.section-head h2{font-size:32px;margin:0 0 6px}.section-head p{color:var(--muted);margin:0}
+.products{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.product{background:var(--paper);border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 7px 22px #3824170b}
+.product-img{height:165px;background:linear-gradient(135deg,#f4e5c9,#e9c98c);display:grid;place-items:center;font-size:70px;overflow:hidden}
+.product-img img{width:100%;height:100%;object-fit:cover}
+.product-body{padding:16px}.product h3{margin:0 0 5px}.product p{margin:0 0 12px;color:var(--muted);font-size:14px;min-height:42px}
+.price-hidden{display:inline-block;background:#f5ead7;color:#78501e;border-radius:20px;padding:5px 10px;font-size:12px;font-weight:bold}
+.about{background:#f1e5d2;border-radius:20px;padding:30px;display:grid;grid-template-columns:1fr 1fr;gap:25px;align-items:center}
+.about-mark{font-size:90px;text-align:center}
+.info-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:22px}
+.info{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:18px}.info b{display:block;margin-bottom:5px}.info span{color:var(--muted);font-size:14px}
+.contact{background:var(--brown);color:white;border-radius:20px;padding:30px;text-align:center}.contact p{color:#efdfcc}
+.contact-actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
+footer{background:#25170f;color:#eee0d0;padding:25px 22px;text-align:center;font-size:13px}
+.admin-entry{position:fixed;right:15px;bottom:15px;z-index:8;background:var(--brown);color:#fff;border:0;border-radius:50px;padding:12px 17px;box-shadow:0 5px 20px #0003}
+.modal{display:none;position:fixed;inset:0;background:#160e0bd9;z-index:10;overflow:auto;padding:22px}.modal.show{display:block}
+.panel{max-width:850px;margin:35px auto;background:var(--paper);border-radius:18px;padding:24px}
+.panel-head{display:flex;justify-content:space-between;align-items:center;gap:10px}.close{border:0;background:#eee2d3;border-radius:8px;padding:8px 12px}
+.admin-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.field{display:flex;flex-direction:column;gap:5px}.field input,.field textarea{border:1px solid var(--line);border-radius:8px;padding:10px;background:white;color:var(--brown);width:100%}
+.field textarea{min-height:75px}.wide{grid-column:1/-1}.admin-list{margin-top:20px}.admin-row{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}.smallbtn{border:0;border-radius:7px;padding:7px 10px;background:#eee2d3;color:var(--brown);margin:2px}.danger{background:#f5d9d4;color:#8d2519}.notice{background:#fff1d6;border:1px solid #e8cb8c;padding:12px;border-radius:10px;color:#674514;font-size:13px;margin:12px 0}
+.hidden{display:none!important}
+[dir=rtl] .nav,[dir=rtl] .topbar{direction:rtl}[dir=rtl] .admin-row{direction:rtl}
+@media(max-width:800px){.hero-inner{grid-template-columns:1fr}.hero-art{min-height:150px}.products{grid-template-columns:repeat(2,1fr)}.navlinks{gap:10px}.about{grid-template-columns:1fr}.info-grid{grid-template-columns:1fr}}
+@media(max-width:520px){.nav{flex-wrap:wrap}.navlinks{order:3;width:100%;justify-content:space-between}.products{grid-template-columns:1fr 1fr;gap:10px}.product-img{height:120px}.product-body{padding:11px}.product p{min-height:60px}.hero{padding:50px 18px}.admin-grid{grid-template-columns:1fr}.wide{grid-column:auto}.topbar{justify-content:center}}
+</style>
+</head>
+<body>
+<div class="topbar"><span id="topMessage">Natural Ethiopian products, delivered with care.</span><span>Bole Gerji, Addis Ababa</span></div>
+<header><nav class="nav">
+<a class="brand" href="#"><span class="logo">🍯</span><span>ETHIO ASBEZA</span></a>
+<div class="navlinks"><a href="#home" data-i="home">Home</a><a href="#products" data-i="products">Products</a><a href="#about" data-i="about">About</a><a href="#contact" data-i="contact">Contact</a></div>
+<select id="language" aria-label="Choose language"><option value="am">አማርኛ</option><option value="en">English</option><option value="om">Afaan Oromoo</option><option value="ti">ትግርኛ</option></select>
+</nav></header>
+<section class="hero" id="home"><div class="hero-inner">
+<div><div class="eyebrow">Authentic • Natural • Ethiopian</div><h1 id="heroTitle">The taste of natural Ethiopia</h1><p id="heroText">We bring you natural honey, butter, shiro and berbere, preserving their authentic traditional flavors. Order easily from wherever you are.</p>
+<div class="actions"><a class="btn primary" href="tel:+251980538003" id="callHero">☎ Call to order</a><a class="btn outline" href="https://t.me/be21be21" target="_blank" rel="noopener" id="telegramHero">✈ Telegram</a></div></div>
+<div class="hero-art" aria-label="Honey and traditional Ethiopian products">🍯 🧈 🌶️</div>
+</div></section>
+<main>
+<section id="products"><div class="section-head"><h2 data-i="productsTitle">Our Products</h2><p data-i="productsSub">Natural products with authentic Ethiopian flavor.</p></div><div class="products" id="productGrid"></div></section>
+<section id="about" style="margin-top:55px"><div class="about"><div><div class="eyebrow" style="color:#9b681d">ETHIO ASBEZA</div><h2 data-i="aboutTitle">A taste you can trust</h2><p data-i="aboutText">We offer honey, traditional butter, shiro and berbere while valuing their natural character and traditional flavor. Your convenience matters to us.</p></div><div class="about-mark">🇪🇹 🍯 🧈 🌶️</div></div></section>
+<section id="contact" style="margin-top:55px"><div class="contact"><h2 data-i="contactTitle">Contact and order</h2><p data-i="contactText">Call us directly or contact us on Telegram to ask about products and current prices.</p><div class="contact-actions"><a class="btn primary" href="tel:+251980538003">☎ +251 980 538 003</a><a class="btn secondary" href="https://t.me/be21be21" target="_blank" rel="noopener">✈ @be21be21</a><a class="btn outline" href="mailto:bereketnigus907@gmail.com">✉ Email</a></div><p style="margin-top:20px">📍 Bole Gerji, Addis Ababa</p></div></section>
+<section style="margin-top:25px"><div class="section-head"><h2 data-i="paymentTitle">Payment methods</h2><p data-i="paymentText">Please confirm the available payment option when placing your order.</p></div><div class="info-grid"><div class="info"><b>Commercial Bank of Ethiopia</b><span>CBE</span></div><div class="info"><b>Telebirr</b><span>Mobile payment</span></div><div class="info"><b data-i="otherBanks">Other available banks</b><span data-i="askAdmin">Ask us for details</span></div></div></section>
+</main>
+<footer>© <span id="year"></span> Ethio Asbeza. <span data-i="rights">All rights reserved.</span></footer>
+<button class="admin-entry" id="adminOpen">⚙ <span data-i="admin">Admin</span></button>
+<div class="modal" id="adminModal"><div class="panel">
+<div class="panel-head"><h2 data-i="dashboard">Administrator dashboard</h2><button class="close" id="closeAdmin">✕</button></div>
+<div class="notice" id="securityNote">Demo dashboard only: products and images are saved in this browser on this device. This PIN is not secure and does not protect a live business website. Connect a secure backend before publishing admin access publicly.</div>
+<div id="loginBox"><div class="field"><label for="pin" data-i="enterPin">Enter administrator PIN</label><input id="pin" type="password" inputmode="numeric" placeholder="Demo PIN: 2468"></div><button class="btn primary" id="loginBtn" style="margin-top:10px" data-i="login">Log in</button><p id="loginError" style="color:#a22"></p></div>
+<div id="adminArea" class="hidden">
+<h3 data-i="addEdit">Add / update product</h3><div class="admin-grid">
+<div class="field"><label data-i="productName">Product name</label><input id="pName" maxlength="60"></div>
+<div class="field"><label data-i="priceAdmin">Price (admin only)</label><input id="pPrice" placeholder="e.g. 850 ETB"></div>
+<div class="field wide"><label data-i="description">Description</label><textarea id="pDesc"></textarea></div>
+<div class="field"><label data-i="image">Product image</label><input id="pImage" type="file" accept="image/*"></div>
+<div class="field"><label data-i="emoji">Fallback symbol</label><input id="pEmoji" maxlength="5" placeholder="🍯"></div>
+</div><button class="btn primary" id="saveProduct" style="margin-top:12px" data-i="save">Save product</button><button class="btn" id="clearForm" style="margin-top:12px" data-i="clear">Clear</button>
+<div class="admin-list"><h3 data-i="manageProducts">Manage products</h3><div id="adminProductList"></div></div>
+<button class="btn" id="logoutBtn" style="margin-top:18px" data-i="logout">Log out</button>
+</div></div></div>
+<script>
+const PHONE="+251980538003", TELEGRAM="https://t.me/be21be21", EMAIL="bereketnigus907@gmail.com";
+const translations={
+en:{home:"Home",products:"Products",about:"About",contact:"Contact",heroTitle:"The taste of natural Ethiopia",heroText:"We bring you natural honey, butter, shiro and berbere, preserving their authentic traditional flavors. Order easily from wherever you are.",call:"Call to order",telegram:"Telegram",productsTitle:"Our Products",productsSub:"Natural products with authentic Ethiopian flavor.",aboutTitle:"A taste you can trust",aboutText:"We offer honey, traditional butter, shiro and berbere while valuing their natural character and traditional flavor. Your convenience matters to us.",contactTitle:"Contact and order",contactText:"Call us directly or contact us on Telegram to ask about products and current prices.",paymentTitle:"Payment methods",paymentText:"Please confirm the available payment option when placing your order.",otherBanks:"Other available banks",askAdmin:"Ask us for details",rights:"All rights reserved.",admin:"Admin",dashboard:"Administrator dashboard",enterPin:"Enter administrator PIN",login:"Log in",addEdit:"Add / update product",productName:"Product name",priceAdmin:"Price (admin only)",description:"Description",image:"Product image",emoji:"Fallback symbol",save:"Save product",clear:"Clear",manageProducts:"Manage products",logout:"Log out",hiddenPrice:"Contact us for price",edit:"Edit",delete:"Delete",saved:"Product saved.",deleted:"Product deleted.",wrongPin:"Incorrect PIN.",top:"Natural Ethiopian products, delivered with care."},
+am:{home:"መነሻ",products:"ምርቶች",about:"ስለ እኛ",contact:"ያግኙን",heroTitle:"የተፈጥሮ ኢትዮጵያ ጣዕም",heroText:"ማር፣ ቅቤ፣ ሽሮ እና በርበሬ የተፈጥሯዊ ጣዕማቸውን ጠብቀን እናቀርብልዎታለን። ባሉበት ሆነው ይዘዙ።",call:"በስልክ ይዘዙ",telegram:"ቴሌግራም",productsTitle:"ምርቶቻችን",productsSub:"ተፈጥሯዊ የኢትዮጵያ ጣዕም ያላቸው ምርቶች።",aboutTitle:"የሚታመን ጣዕም",aboutText:"ማር፣ ባህላዊ ቅቤ፣ ሽሮ እና በርበሬን ተፈጥሯዊ ባህሪያቸውንና ጣዕማቸውን ጠብቀን እናቀርባለን።",contactTitle:"ያግኙን እና ይዘዙ",contactText:"ስለ ምርቶችና የአሁኑን ዋጋ ለመጠየቅ በቀጥታ ይደውሉልን ወይም በቴሌግራም ያግኙን።",paymentTitle:"የክፍያ ዘዴዎች",paymentText:"ትዕዛዝ ሲያስገቡ ያሉትን የክፍያ አማራጮች ያረጋግጡ።",otherBanks:"ሌሎች የባንክ አማራጮች",askAdmin:"ዝርዝር ለማግኘት ያግኙን",rights:"መብቱ በሕግ የተጠበቀ ነው።",admin:"አስተዳዳሪ",dashboard:"የአስተዳዳሪ ገጽ",enterPin:"የአስተዳዳሪ ፒን ያስገቡ",login:"ግባ",addEdit:"ምርት ጨምር / አስተካክል",productName:"የምርት ስም",priceAdmin:"ዋጋ (ለአስተዳዳሪ ብቻ)",description:"መግለጫ",image:"የምርት ፎቶ",emoji:"ምልክት",save:"አስቀምጥ",clear:"አጽዳ",manageProducts:"ምርቶችን አስተዳድር",logout:"ውጣ",hiddenPrice:"ዋጋ ለማወቅ ያግኙን",edit:"አስተካክል",delete:"ሰርዝ",saved:"ምርቱ ተቀምጧል።",deleted:"ምርቱ ተሰርዟል።",wrongPin:"የተሳሳተ ፒን።",top:"ተፈጥሯዊ የኢትዮጵያ ምርቶች።"},
+om:{home:"Fuula jalqabaa",products:"Oomishaalee",about:"Waa'ee keenya",contact:"Nu qunnamaa",heroTitle:"Dhandhama uumamaa Itoophiyaa",heroText:"Damma, dhadhaa, shiroo fi barbaree dhandhama isaanii isa aadaa eegnee isiniif dhiyeessina. Bakka jirtanitti ajajaa.",call:"Bilbilaan ajajaa",telegram:"Telegram",productsTitle:"Oomishaalee keenya",productsSub:"Oomishaalee uumamaa dhandhama Itoophiyaa qaban.",aboutTitle:"Dhandhama amanamaa",aboutText:"Damma, dhadhaa aadaa, shiroo fi barbaree amala uumamaa fi dhandhama isaanii eegnee dhiyeessina.",contactTitle:"Nu qunnamaa, ajajaa",contactText:"Oomishaalee fi gatii isaanii gaafachuuf kallattiin nuuf bilbilaa ykn Telegram irratti nu qunnamaa.",paymentTitle:"Mala kaffaltii",paymentText:"Yeroo ajajtan filannoo kaffaltii jiru mirkaneeffadhaa.",otherBanks:"Baankota biroo",askAdmin:"Odeeffannoo dabalataaf nu qunnamaa",rights:"Mirgi hundi eegamaadha.",admin:"Bulchaa",dashboard:"Fuula bulchaa",enterPin:"PIN bulchaa galchaa",login:"Seeni",addEdit:"Oomisha dabali / haaromsi",productName:"Maqaa oomishaa",priceAdmin:"Gatii (bulchaa qofa)",description:"Ibsa",image:"Suuraa oomishaa",emoji:"Mallattoo bakka bu'aa",save:"Olkaa'i",clear:"Haqi",manageProducts:"Oomishaalee bulchi",logout:"Ba'i",hiddenPrice:"Gatii gaafachuuf nu qunnamaa",edit:"Gulaali",delete:"Haqi",saved:"Oomishni olkaa'ameera.",deleted:"Oomishni haqameera.",wrongPin:"PIN sirrii miti.",top:"Oomishaalee uumamaa Itoophiyaa."},
+ti:{home:"መበገሲ",products:"ፍርያት",about:"ብዛዕባና",contact:"ርኸቡና",heroTitle:"ተፈጥሮኣዊ ጣዕሚ ኢትዮጵያ",heroText:"መዓር፣ ቅቤ፣ ሽሮን በርበረን ባህላዊ ጣዕሞም ሓሊና ነቕርበልኩም። ኣብ ዘለኹምዎ ኮይንኩም ኣዝዙ።",call:"ብስልኪ ኣዝዙ",telegram:"ቴሌግራም",productsTitle:"ፍርያትና",productsSub:"ተፈጥሮኣዊ ፍርያት ምስ ናይ ኢትዮጵያ ጣዕሚ።",aboutTitle:"ዘተኣማምን ጣዕሚ",aboutText:"መዓር፣ ባህላዊ ቅቤ፣ ሽሮን በርበረን ተፈጥሮኣዊ ባህርያቶምን ጣዕሞምን ሓሊና ነቕርብ።",contactTitle:"ርኸቡናን ኣዝዙን",contactText:"ብዛዕባ ፍርያትን ሕጂ ዘሎ ዋጋን ንምሕታት ብቐጥታ ደውሉልና ወይ ብቴሌግራም ርኸቡና።",paymentTitle:"ኣገባብ ክፍሊት",paymentText:"ትእዛዝ ኣብ እትህቡሉ እዋን ዘሎ ኣማራጺ ክፍሊት ኣረጋግጹ።",otherBanks:"ካልኦት ባንክታት",askAdmin:"ንዝርዝር ሓበሬታ ርኸቡና",rights:"ኩሉ መሰላት ዝተሓለወ እዩ።",admin:"ኣስተዳዳሪ",dashboard:"ናይ ኣስተዳዳሪ ገጽ",enterPin:"PIN ኣስተዳዳሪ ኣእትዉ",login:"እቶ",addEdit:"ፍርያት ወስኽ / ኣመሓይሽ",productName:"ስም ፍርያት",priceAdmin:"ዋጋ (ንኣስተዳዳሪ ጥራይ)",description:"መግለጺ",image:"ስእሊ ፍርያት",emoji:"ምልክት",save:"ዓቅብ",clear:"ኣጽርይ",manageProducts:"ፍርያት ኣመሓድር",logout:"ውጻእ",hiddenPrice:"ዋጋ ንምፍላጥ ርኸቡና",edit:"ኣመሓይሽ",delete:"ሰርዝ",saved:"ፍርያት ተዓቂቡ።",deleted:"ፍርያት ተሰሪዙ።",wrongPin:"ጌጋ PIN።",top:"ተፈጥሮኣዊ ፍርያት ኢትዮጵያ።"}
+};
+const defaultProducts=[
+{id:1,name:"Natural Honey",desc:"Pure Ethiopian honey with its natural flavor.",price:"",emoji:"🍯",image:""},
+{id:2,name:"Traditional Butter",desc:"Traditional Ethiopian butter (Kibe).",price:"",emoji:"🧈",image:""},
+{id:3,name:"Shiro",desc:"Traditional Ethiopian shiro flour.",price:"",emoji:"🥣",image:""},
+{id:4,name:"Berbere",desc:"Traditional Ethiopian berbere spice.",price:"",emoji:"🌶️",image:""}
+];
+let products=loadProducts(),editingId=null,currentLang="am";
+function loadProducts(){try{const x=JSON.parse(localStorage.getItem("ethioAsbezaProducts"));return Array.isArray(x)?x:defaultProducts}catch(e){return defaultProducts}}
+function saveStorage(){try{localStorage.setItem("ethioAsbezaProducts",JSON.stringify(products));return true}catch(e){alert("Storage is full. Please use smaller images.");return false}}
+function t(k){return translations[currentLang][k]||translations.en[k]||k}
+function renderProducts(){const grid=document.getElementById("productGrid");grid.innerHTML="";products.forEach(p=>{const card=document.createElement("article");card.className="product";const visual=p.image?`<img src="${p.image}" alt="">`:`<span>${escapeHtml(p.emoji||"🛍️")}</span>`;card.innerHTML=`<div class="product-img">${visual}</div><div class="product-body"><h3>${escapeHtml(p.name)}</h3><p>${escapeHtml(p.desc||"")}</p><span class="price-hidden">${t("hiddenPrice")}</span></div>`;grid.appendChild(card)})}
+function escapeHtml(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function setLanguage(lang){currentLang=lang;document.documentElement.lang=lang;document.documentElement.dir="ltr";document.querySelectorAll("[data-i]").forEach(el=>el.textContent=t(el.dataset.i));document.getElementById("heroTitle").textContent=t("heroTitle");document.getElementById("heroText").textContent=t("heroText");document.getElementById("callHero").textContent="☎ "+t("call");document.getElementById("telegramHero").textContent="✈ "+t("telegram");document.getElementById("topMessage").textContent=t("top");document.getElementById("language").value=lang;renderProducts();if(!document.getElementById("adminArea").classList.contains("hidden"))renderAdminList()}
+document.getElementById("language").addEventListener("change",e=>setLanguage(e.target.value));
+document.getElementById("year").textContent=new Date().getFullYear();renderProducts();setLanguage("am");
+const modal=document.getElementById("adminModal");document.getElementById("adminOpen").onclick=()=>modal.classList.add("show");document.getElementById("closeAdmin").onclick=()=>modal.classList.remove("show");modal.addEventListener("click",e=>{if(e.target===modal)modal.classList.remove("show")});
+document.getElementById("loginBtn").onclick=()=>{if(document.getElementById("pin").value==="2468"){document.getElementById("loginBox").classList.add("hidden");document.getElementById("adminArea").classList.remove("hidden");renderAdminList()}else document.getElementById("loginError").textContent=t("wrongPin")};
+function renderAdminList(){const box=document.getElementById("adminProductList");box.innerHTML="";products.forEach(p=>{const row=document.createElement("div");row.className="admin-row";row.innerHTML=`<div><b>${escapeHtml(p.name)}</b><br><small>${escapeHtml(p.price||"No price entered")}</small></div><div><button class="smallbtn" data-edit="${p.id}">${t("edit")}</button><button class="smallbtn danger" data-delete="${p.id}">${t("delete")}</button></div>`;box.appendChild(row)});box.querySelectorAll("[data-edit]").forEach(b=>b.onclick=()=>editProduct(Number(b.dataset.edit)));box.querySelectorAll("[data-delete]").forEach(b=>b.onclick=()=>{if(confirm(t("delete")+"?")){products=products.filter(p=>p.id!==Number(b.dataset.delete));saveStorage();renderAdminList();renderProducts()}})}
+function editProduct(id){const p=products.find(x=>x.id===id);if(!p)return;editingId=id;document.getElementById("pName").value=p.name;document.getElementById("pPrice").value=p.price||"";document.getElementById("pDesc").value=p.desc||"";document.getElementById("pEmoji").value=p.emoji||"";document.getElementById("pImage").value=""}
+document.getElementById("saveProduct").onclick=()=>{const name=document.getElementById("pName").value.trim();if(!name){alert("Enter a product name.");return}const existing=products.find(p=>p.id===editingId);const file=document.getElementById("pImage").files[0];const saveData=image=>{const item={id:editingId||Date.now(),name,price:document.getElementById("pPrice").value.trim(),desc:document.getElementById("pDesc").value.trim(),emoji:document.getElementById("pEmoji").value.trim()||"🛍️",image:image!==undefined?image:(existing?.image||"")};if(editingId)products=products.map(p=>p.id===editingId?item:p);else products.push(item);if(saveStorage()){renderProducts();renderAdminList();clearForm();alert(t("saved"))}};if(file){if(file.size>700000){alert("Please choose an image smaller than 700 KB.");return}const reader=new FileReader();reader.onload=()=>saveData(reader.result);reader.readAsDataURL(file)}else saveData(undefined)};
+function clearForm(){editingId=null;["pName","pPrice","pDesc","pEmoji","pImage"].forEach(id=>document.getElementById(id).value="")}
+document.getElementById("clearForm").onclick=clearForm;document.getElementById("logoutBtn").onclick=()=>{document.getElementById("adminArea").classList.add("hidden");document.getElementById("loginBox").classList.remove("hidden");document.getElementById("pin").value="";clearForm()};
+</script>
+</body></html>
